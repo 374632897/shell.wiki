@@ -1,1 +1,1 @@
-# Linux Command Line And Shell Scripting Bible study notes.
+# The study notes of Linux Command Line And Shell Scripting Bible .
